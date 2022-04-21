@@ -1,8 +1,8 @@
-Running samples for Heidi Steiner.
+# Running samples for Heidi Steiner.
 
 20 Gut samples:
 
-# Failures in initial run:
+## Failures in initial run:
 
 1)
 ```
